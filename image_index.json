@@ -71473,6 +71473,7 @@
     "UI_Event_ML_Icon_Arrow_Blue.webp",
     "UI_Event_ML_Icon_Arrow_Red.webp",
     "UI_Event_ML_Replay_icon.webp",
+    "UI_Event_Map_PartnerThumb_Bg.webp",
     "UI_Event_SD_Link_Icon.webp",
     "UI_Event_SD_Tmb_Square_TextBase #7310.webp",
     "UI_Event_SD_Tmb_Square_TextBase%20%237310.webp",
@@ -74520,5 +74521,19 @@
     "UI_Common_WeaponIcon_Base_mini.webp",
     "UI_Common_WeaponIcon_EXFrame.webp",
     "UI_Common_WeaponIcon_map.webp"
+  ],
+  "images/newyear2027": [
+    "14dafba71a16.webp",
+    "28afc815007c.webp",
+    "29f65143604e.webp",
+    "330b29d6bca8.webp",
+    "57b0fc1e97ea.webp",
+    "63e32264ad97.webp",
+    "6a50e20003b0.webp",
+    "88909acc0a0f.webp",
+    "8f52f6891526.webp",
+    "995cdff1f4dd.webp",
+    "a0ecd3ac8fc0.webp",
+    "f19033cb406f.webp"
   ]
 }
